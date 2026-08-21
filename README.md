@@ -3,7 +3,7 @@
 ---
 
 ### About Me:
-- I'm currently a **3rd-year Computer Science student**.  
+- I'm currently a **4th-year Computer Science student**.  
 - I have experience in **backend development**, **C++ programming**, and **problem solving**.  
 - Always eager to learn, collaborate, and contribute to **open-source projects**.  
 - Currently working on improving my **DSA skills** and **building projects**.    
